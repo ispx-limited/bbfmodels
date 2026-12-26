@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/ispx-limited/bbfmodels/compare/v0.7.1...v0.7.2) (2026-12-26)
+
+
+### Fixed
+
+* **models:** shipped descriptions match the documents as now published ([#39](https://github.com/ispx-limited/bbfmodels/issues/39)) ([985fab3](https://github.com/ispx-limited/bbfmodels/commit/985fab34604d53b38440b0052e831532af8bddd9))
+
 ## [0.7.1](https://github.com/ispx-limited/bbfmodels/compare/v0.7.0...v0.7.1) (2026-11-02)
 
 
