@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.3](https://github.com/ispx-limited/bbfmodels/compare/v0.7.2...v0.7.3) (2027-01-01)
+
+
+### Fixed
+
+* **docs:** build the site for pull requests ([#42](https://github.com/ispx-limited/bbfmodels/issues/42)) ([3fa46b4](https://github.com/ispx-limited/bbfmodels/commit/3fa46b4e5e20f18c7298ce0474b39156c8897c5d))
+
 ## [0.7.2](https://github.com/ispx-limited/bbfmodels/compare/v0.7.1...v0.7.2) (2026-12-26)
 
 
